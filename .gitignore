@@ -1,0 +1,7 @@
+# Godot import cache and exported builds
+.import/
+*.import
+build/
+# Python
+__pycache__/
+*.pyc
