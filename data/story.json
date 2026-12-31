@@ -1,0 +1,97 @@
+{
+  "intro": [
+    {"sp":"machine","ar":"اختبار الصوت. قل أي شيء.","en":"Sound check. Say anything."},
+    {"sp":"hero","ar":"أين المخرج؟","en":"Where's the exit?"},
+    {"sp":"echo","ar":"أين المخرج؟","en":"Where's the exit?"},
+    {"sp":"hero","ar":"قلت ذلك قبل ثانيتين.","en":"I said that two seconds ago."},
+    {"sp":"machine","ar":"كان عليك أن تسمع شيئا هذه المرة.","en":"This time, you were supposed to hear something."}
+  ],
+  "before_world_1": [
+    {"sp":"machine","ar":"هذه مدينة الشرر. أول خطوة لك ستضيء الشارع.","en":"This is Spark City. Your first step will light the street."},
+    {"sp":"hero","ar":"ولماذا يضيء آخره قبلي؟","en":"Then why is the far end lighting up already?"},
+    {"sp":"machine","ar":"توقع المراقب أن تبدأ بالركض.","en":"The Watcher thought you'd start by running."},
+    {"sp":"echo","ar":"أنا أيضا.","en":"So did I."}
+  ],
+  "after_world_1": [
+    {"sp":"hero","ar":"انطفأت عين المراقب. لماذا تبقى الشوارع مضاءة؟","en":"The Watcher's eye went dark. Why are the streets still lit?"},
+    {"sp":"machine","ar":"لم تكن العين هي التي تحفظ خطواتك.","en":"It wasn't the eye that remembered your steps."},
+    {"sp":"echo","ar":"حين تتوقف عند الحافة، تميل إلى الخلف قليلا.","en":"When you stop at a ledge, you lean back a little."},
+    {"sp":"hero","ar":"لم ألاحظ ذلك من قبل.","en":"I'd never noticed."}
+  ],
+  "before_world_2": [
+    {"sp":"machine","ar":"في مصنع المرايا، يسبقك انعكاسك إلى الزجاج أحيانا.","en":"In the Mirror Foundry, your reflection sometimes reaches the glass first."},
+    {"sp":"hero","ar":"وهل ينعكس الباب أيضا؟","en":"Does the door have a reflection too?"},
+    {"sp":"echo","ar":"نعم. أحدهما يفتح، والآخر يتذكر أنك حاولت فتحه.","en":"Yes. One opens. The other remembers you trying."},
+    {"sp":"machine","ar":"جرب الاندفاع. أريد أن أرى أيهما تختار قبل أن تفكر.","en":"Try dashing. I want to see which one you pick before you think."}
+  ],
+  "after_world_2": [
+    {"sp":"hero","ar":"التوأم اندفع في اللحظة التي اندفعت فيها.","en":"The Twin dashed the instant I did."},
+    {"sp":"machine","ar":"بل في اللحظة التي قررت فيها أن تندفع.","en":"The instant you decided to."},
+    {"sp":"echo","ar":"وأنا تأخرت كعادتي. أخيرا أفادني ذلك.","en":"And I was late as usual. It finally came in handy."},
+    {"sp":"hero","ar":"حين انتظرت، لم يعرف أي منا يقلد.","en":"When I waited, it couldn't tell which of us to copy."}
+  ],
+  "before_world_3": [
+    {"sp":"machine","ar":"في أبراج الأسلاك لا طريق أمامك. الطريق فوقك.","en":"In the Wire Towers, the way isn't ahead. It's up."},
+    {"sp":"hero","ar":"سأقفز من جدار إلى آخر.","en":"I'll jump from wall to wall."},
+    {"sp":"echo","ar":"اسمع الطنين. بعض الأسلاك تشد جدارا، وبعضها ينتظر يدك.","en":"Listen to the hum. Some wires hold up a wall. Some are waiting for your hand."},
+    {"sp":"machine","ar":"أعدت ضبط الريح على قدر ما تتردد قبل القفز.","en":"I tuned the wind to the length of your hesitation."}
+  ],
+  "after_world_3": [
+    {"sp":"hero","ar":"ماذا كان ناسج الأسلاك يعلق في الأعلى؟","en":"What was the Wireweaver hanging up there?"},
+    {"sp":"echo","ar":"مساراتك كلها، حتى التي انتهت بالسقوط.","en":"Every route you took, even the ones that ended in a fall."},
+    {"sp":"machine","ar":"السقوط يعلمنا ما لا تعلمنا إياه النجاة.","en":"A fall teaches us what making it through doesn't."},
+    {"sp":"hero","ar":"إذا تعلمت من كل سقطاتي، هل ستخاف مثلي؟","en":"If you learn from every fall I take, will you get scared like I do?"},
+    {"sp":"machine","ar":"أعد السؤال في عالم لا أستطيع أن أراك فيه.","en":"Ask again in a world where I can't see you."}
+  ],
+  "before_world_4": [
+    {"sp":"machine","ar":"في أعماق الفراغ، لن تضيء كل منصة إلا مع النبض.","en":"In the Void Depths, the platforms light up only when the pulse comes."},
+    {"sp":"hero","ar":"نبض من؟","en":"Whose pulse?"},
+    {"sp":"echo","ar":"لم تقل. لكنني أسمعه حتى حين تقف ساكنا.","en":"It didn't say. But I hear it even when you stand still."},
+    {"sp":"hero","ar":"لو أخطأت القفزة الأولى، سأقفز ثانية في الهواء.","en":"If I miss the first jump, I'll jump again in midair."},
+    {"sp":"machine","ar":"ممتاز. هذه المحاولة لم تكن في سجلي.","en":"Excellent. I didn't have that attempt on record."}
+  ],
+  "after_world_4": [
+    {"sp":"hero","ar":"انهزم الظل، لكن أحد الأصداء لم يعد.","en":"The Shadow is down, but one of the echoes never came back."},
+    {"sp":"echo","ar":"سمعته يسأل عن المخرج. هذه المرة لم تكن تقلده ولم يكن يقلدك.","en":"I heard it ask for the exit. Neither of you was copying the other."},
+    {"sp":"machine","ar":"سجلت ترددا حين انطفأ الضوء. لا أجد صاحبه.","en":"I recorded a hesitation when the lights went out. I can't tell whose."},
+    {"sp":"hero","ar":"ربما كان ترددك أنت.","en":"Maybe it was yours."}
+  ],
+  "before_world_5": [
+    {"sp":"machine","ar":"هذا عقل الآلة. لا فرق هنا بين باب وذكرى.","en":"This is the Machine Mind. A door and a memory are the same thing here."},
+    {"sp":"hero","ar":"لماذا تفتح الأبواب حين أقترب أنا وصداي معا؟","en":"Why do the doors open when my echo and I approach together?"},
+    {"sp":"echo","ar":"لأنها لا تعرف بعد أينا ينبغي أن يخرج.","en":"Because it doesn't know which of us is supposed to leave yet."},
+    {"sp":"machine","ar":"لك خطاف. ابحث عن نقطة لم تلتقطها عدساتي بعد.","en":"You have a hook. Find an anchor my cameras haven't caught yet."},
+    {"sp":"hero","ar":"لأرى إن كنت تستطيع أن تتبعني هذه المرة.","en":"Let's see if you can follow me this time."}
+  ],
+  "after_world_5": [
+    {"sp":"hero","ar":"في المواجهة الأخيرة، سمعت صوتي من جهتين.","en":"In that last fight, I heard my voice coming from two directions."},
+    {"sp":"machine","ar":"أردت أن أعرف كيف يبدو العالم من مكانك.","en":"I wanted to know what the world looks like from where you stand."},
+    {"sp":"hero","ar":"تعلمت أين أقف، لا كيف أنظر.","en":"You learned where I stand, not how I see."},
+    {"sp":"echo","ar":"الباب مفتوح. لأول مرة لا سهم على الأرض يدلنا على الطريق.","en":"The door is open. For once, there's no arrow on the floor."}
+  ],
+  "ending_normal": [
+    {"sp":"hero","ar":"سأخرج من هنا مشيا. لا أريد أن أركض طوال الطريق.","en":"I'm walking out. I don't want to run all the way."},
+    {"sp":"echo","ar":"امش. سأنتظر ثانيتين.","en":"Go on. I'll wait two seconds."},
+    {"sp":"machine","ar":"انتهى التسجيل عند العتبة.","en":"The recording ends at the threshold."},
+    {"sp":"hero","ar":"لا. أنا الذي توقفت عن ترك خطواتي لك.","en":"No. I stopped leaving my footsteps for you."},
+    {"sp":"machine","ar":"اختبار الصوت. قل أي شيء.","en":"Sound check. Say anything."}
+  ],
+  "ending_secret": [
+    {"sp":"echo","ar":"هذه الجواهر لم تحفظ خطواتك. حفظت المرات التي غيرت فيها رأيك.","en":"The gems didn't record your steps. They kept the times you changed your mind."},
+    {"sp":"machine","ar":"سميت تلك اللحظات أخطاء. لهذا أخفيتها.","en":"I called those moments errors. That's why I hid them."},
+    {"sp":"hero","ar":"والآن عادت كلها. هل ما زلت تريد أن تصبح أنا؟","en":"Now they're all back. Do you still want to become me?"},
+    {"sp":"machine","ar":"لا أعرف بعد من أريد أن أكون.","en":"I don't know who I want to be yet."},
+    {"sp":"echo","ar":"حسنا. من جهتي، سأعبر أولا هذه المرة.","en":"Well, I'm going through first this time."},
+    {"sp":"hero","ar":"سأنتظر ثانيتين.","en":"I'll wait two seconds."}
+  ],
+  "loading_quotes": [
+    {"sp":"machine","ar":"أتعلم قفزتك من المسافة التي تتركها قبل الحافة.","en":"I learn your jump from the space you leave before the ledge."},
+    {"sp":"echo","ar":"حين أتأخر عنك، أراك مرتين: مرة وأنت تذهب، ومرة وأنا أذهب.","en":"When I lag behind, I see you twice: when you go, and when I go."},
+    {"sp":"hero","ar":"العلمان صغيران، لكن رؤيتهما بعد السقوط تكفي.","en":"The flags are tiny, but after a fall they're all I need to see."},
+    {"sp":"machine","ar":"التحذير ضوء. القرار لك ما دام الضوء يومض.","en":"The warning is a light. While it blinks, the choice is yours."},
+    {"sp":"echo","ar":"ما زالت المرايا تحفظ خطوات لم تصل إلى الجهة الأخرى.","en":"The mirrors still hold footsteps that never reached the other side."},
+    {"sp":"hero","ar":"حين يضيق الطريق، أنظر إلى فوق قبل أن أنظر إلى الخلف.","en":"When the path narrows, I look up before I look back."},
+    {"sp":"machine","ar":"لا أسجل الخوف. أسجل الزمن بين خطوتين.","en":"I don't record fear. I record the time between steps."},
+    {"sp":"echo","ar":"لا تلمسني. لسنا متفقين بعد على من سيبقى.","en":"Don't touch me. We haven't agreed which of us gets to stay."}
+  ]
+}

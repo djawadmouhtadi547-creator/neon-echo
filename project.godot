@@ -1,0 +1,61 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=4
+
+[application]
+
+config/name="NEON ECHO"
+config/description="Echo — a deceptive neon platformer where the machine learns from you."
+run/main_scene="res://Main.tscn"
+config/icon="res://icon.png"
+config/name_localized={
+"ar": "صدى النيون",
+"en": "NEON ECHO"
+}
+
+[autoload]
+
+Ar="*res://scripts/autoload/Ar.gd"
+Game="*res://scripts/autoload/Game.gd"
+Pred="*res://scripts/autoload/Pred.gd"
+Snd="*res://scripts/autoload/Snd.gd"
+
+[display]
+
+window/size/width=1280
+window/size/height=720
+window/stretch/mode="2d"
+window/stretch/aspect="keep"
+
+[geometry]
+
+2d/snap/snap_2d_transforms_to_pixel=false
+2d/snap/snap_2d_vertices_to_pixel=false
+
+[gui]
+
+common/snap_controls_to_pixels=false
+theme/default_font_multichannel_signed_distance_field=false
+
+[physics]
+
+2d/default_gravity=1150.0
+common/max_physics_steps_per_frame=4
+
+[rendering]
+
+quality/driver/driver_name="GLES2"
+quality/driver/fallback_to_gles2=true
+vram_compression/import_etc=true
+vram_compression/import_etc2=false
+environment/default_environment="res://default_env.tres"
+quality/2d/use_pixel_snap=false
+textures/vram_compression/import_etc2=false
+limits/opengl/max_renderable_elements=4096
+low_processor_usage_mode=false
